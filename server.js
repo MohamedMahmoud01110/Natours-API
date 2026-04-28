@@ -31,7 +31,6 @@ mongoose
 process.on('unhandledRejection', (err) => {
   // eslint-disable-next-line no-console
   console.log(err.name, err.message);
-  console.log('Unhandled rejection ..');
   app.close(() => {
     process.exit(1); //0 for success 1 for failure
   });

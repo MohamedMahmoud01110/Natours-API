@@ -133,7 +133,7 @@ schema.virtual('durationWeeks').get(function () {
 });
 //DOCUMENT MIDDLEWARE
 schema.pre('save', async function () {
-  console.log(this);
+  // console.log(this);
   this.slug = slugify(this.name, { lower: true });
 });
 
@@ -190,10 +190,10 @@ schema.pre(/^find/, async function () {
   // next();
 });
 
-schema.post(/^find/, function (docs, next) {
-  console.log(`Query took ${Date.now() - this.start} milliseconds!`);
-  next();
-});
+// schema.post(/^find/, function (docs, next) {
+// console.log(`Query took ${Date.now() - this.start} milliseconds!`);
+//   next();
+// });
 
 //AGGREGATION MIDDLEWARE
 // schema.pre('aggregate', function (next) {

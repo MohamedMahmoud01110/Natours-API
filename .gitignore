@@ -10,10 +10,7 @@ node_modules/
 .env.*
 config.env
 # =========================
-#  bundlers
 # =========================
-public/js/bundle.js
-public/js/bundle.js.map
 # =========================
 #  Logs
 # =========================
